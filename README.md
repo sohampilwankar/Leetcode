@@ -21,6 +21,7 @@
 | [0001-two-sum](https://github.com/sohampilwankar/Leetcode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sohampilwankar/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sohampilwankar/Leetcode/tree/master/0027-remove-element) |
+| [0046-permutations](https://github.com/sohampilwankar/Leetcode/tree/master/0046-permutations) |
 | [0705-design-hashset](https://github.com/sohampilwankar/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/sohampilwankar/Leetcode/tree/master/0706-design-hashmap) |
 | [0946-validate-stack-sequences](https://github.com/sohampilwankar/Leetcode/tree/master/0946-validate-stack-sequences) |
@@ -125,4 +126,8 @@
 | ------- |
 | [0100-same-tree](https://github.com/sohampilwankar/Leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/sohampilwankar/Leetcode/tree/master/0101-symmetric-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/sohampilwankar/Leetcode/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
