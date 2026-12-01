@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/sohampilwankar/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sohampilwankar/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sohampilwankar/Leetcode/tree/master/0070-climbing-stairs) |
 | [0836-rectangle-overlap](https://github.com/sohampilwankar/Leetcode/tree/master/0836-rectangle-overlap) |
@@ -22,6 +23,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sohampilwankar/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sohampilwankar/Leetcode/tree/master/0027-remove-element) |
 | [0046-permutations](https://github.com/sohampilwankar/Leetcode/tree/master/0046-permutations) |
+| [0066-plus-one](https://github.com/sohampilwankar/Leetcode/tree/master/0066-plus-one) |
 | [0705-design-hashset](https://github.com/sohampilwankar/Leetcode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/sohampilwankar/Leetcode/tree/master/0706-design-hashmap) |
 | [0946-validate-stack-sequences](https://github.com/sohampilwankar/Leetcode/tree/master/0946-validate-stack-sequences) |
