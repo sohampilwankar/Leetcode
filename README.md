@@ -40,6 +40,7 @@
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/sohampilwankar/Leetcode/tree/master/0058-length-of-last-word) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sohampilwankar/Leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Greedy
 |  |
